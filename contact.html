@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Alex Voss</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+
+  <nav>
+    <a class="nav-logo" href="index.html">AV<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="page">
+    <div class="container">
+
+```
+  <!-- PAGE HEADER -->
+  <div style="padding: 3rem 0 calc(var(--gap)*1.5);">
+    <span class="label" style="display:block; margin-bottom:1rem;">04 / GET IN TOUCH</span>
+    <h1 class="display fade-in" style="line-height:0.88;">CONTACT</h1>
+    <p style="color:var(--muted); max-width:560px; margin-top:1.5rem;" class="fade-in">
+      Got a project in mind? Looking for a design partner? Or just want to say hi?
+      I read every message and try to reply within 48 hours.
+    </p>
+  </div>
+
+  <!-- CONTENT SPLIT -->
+  <div class="grid-2" style="gap:calc(var(--gap)*2); align-items:start; margin-bottom:calc(var(--gap)*2);">
+
+    <!-- LEFT: FORM -->
+    <div class="fade-in">
+      <div style="border-top:1px solid var(--border); padding-top:1.5rem; margin-bottom:2rem;">
+        <span class="label">Send a Message</span>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="name">Your Name</label>
+        <input class="form-input" type="text" id="name" placeholder="Jane Smith" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="email">Email Address</label>
+        <input class="form-input" type="email" id="email" placeholder="jane@company.com" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="budget">Project Type</label>
+        <select class="form-input" id="budget" style="appearance:none; cursor:pointer;">
+          <option value="" disabled selected>Select project type</option>
+          <option>Product Design</option>
+          <option>Brand Identity</option>
+          <option>Web Development</option>
+          <option>Design System</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="message">Message</label>
+        <textarea class="form-textarea" id="message" placeholder="Tell me about your project — what you're building, your timeline, and any challenges you're facing..."></textarea>
+      </div>
+
+      <button class="btn btn-primary btn-arrow" onclick="handleSubmit()" style="width:100%; justify-content:center;">
+        Send Message
+      </button>
+
+      <!-- Success state (hidden) -->
+      <div id="success-msg" style="display:none; margin-top:1.5rem; padding:1.5rem; background:rgba(232,255,0,0.08); border:1px solid var(--accent);">
+        <p style="color:var(--accent); font-size:0.8rem; letter-spacing:0.1em;">✓ MESSAGE SENT — I'll be in touch within 48 hours.</p>
+      </div>
+    </div>
+
+    <!-- RIGHT: INFO -->
+    <div class="fade-in">
+      <!-- Highlight box -->
+      <div class="highlight-box" style="margin-bottom:var(--gap);">
+        <h3>Open to Work</h3>
+        <p style="font-family:var(--ff-mono); font-size:0.8rem; margin-top:0.5rem; opacity:0.7;">
+          Currently accepting freelance projects starting Q3 2026. Ideal engagements: 1–6 months, with clear scope and collaborative teams.
+        </p>
+      </div>
+
+      <!-- Direct info -->
+      <div style="border:1px solid var(--border); padding:2rem; margin-bottom:var(--gap);">
+        <div style="margin-bottom:1.8rem;">
+          <div class="label" style="margin-bottom:0.4rem;">Email</div>
+          <a href="mailto:hello@alexvoss.design" style="color:var(--text); text-decoration:none; font-size:0.9rem; transition:color 0.2s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--text)'">
+            hello@alexvoss.design
+          </a>
+        </div>
+        <div style="margin-bottom:1.8rem;">
+          <div class="label" style="margin-bottom:0.4rem;">Based In</div>
+          <span style="font-size:0.9rem;">Berlin, Germany (CET/UTC+1)</span>
+        </div>
+        <div>
+          <div class="label" style="margin-bottom:0.4rem;">Response Time</div>
+          <span style="font-size:0.9rem; color:var(--accent);">Within 48 hours</span>
+        </div>
+      </div>
+
+      <!-- Social -->
+      <div>
+        <div class="label" style="margin-bottom:1.2rem;">Find Me Online</div>
+        <div style="display:flex; flex-direction:column; gap:0.75rem;">
+          <a href="#" style="display:flex; align-items:center; justify-content:space-between; padding:1rem 1.25rem; border:1px solid var(--border); color:var(--text); text-decoration:none; font-size:0.8rem; transition: border-color 0.2s, background 0.2s;" onmouseover="this.style.borderColor='var(--accent)'; this.style.background='rgba(232,255,0,0.03)'" onmouseout="this.style.borderColor='var(--border)'; this.style.background='transparent'">
+            <span style="letter-spacing:0.1em;">GITHUB</span>
+            <span style="color:var(--muted);">→</span>
+          </a>
+          <a href="#" style="display:flex; align-items:center; justify-content:space-between; padding:1rem 1.25rem; border:1px solid var(--border); color:var(--text); text-decoration:none; font-size:0.8rem; transition: border-color 0.2s, background 0.2s;" onmouseover="this.style.borderColor='var(--accent)'; this.style.background='rgba(232,255,0,0.03)'" onmouseout="this.style.borderColor='var(--border)'; this.style.background='transparent'">
+            <span style="letter-spacing:0.1em;">DRIBBBLE</span>
+            <span style="color:var(--muted);">→</span>
+          </a>
+          <a href="#" style="display:flex; align-items:center; justify-content:space-between; padding:1rem 1.25rem; border:1px solid var(--border); color:var(--text); text-decoration:none; font-size:0.8rem; transition: border-color 0.2s, background 0.2s;" onmouseover="this.style.borderColor='var(--accent)'; this.style.background='rgba(232,255,0,0.03)'" onmouseout="this.style.borderColor='var(--border)'; this.style.background='transparent'">
+            <span style="letter-spacing:0.1em;">LINKEDIN</span>
+            <span style="color:var(--muted);">→</span>
+          </a>
+          <a href="#" style="display:flex; align-items:center; justify-content:space-between; padding:1rem 1.25rem; border:1px solid var(--border); color:var(--text); text-decoration:none; font-size:0.8rem; transition: border-color 0.2s, background 0.2s;" onmouseover="this.style.borderColor='var(--accent)'; this.style.background='rgba(232,255,0,0.03)'" onmouseout="this.style.borderColor='var(--border)'; this.style.background='transparent'">
+            <span style="letter-spacing:0.1em;">READ.CV</span>
+            <span style="color:var(--muted);">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+```
+
+  </div>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-copy">© 2026 Alex Voss. All rights reserved.</span>
+        <ul class="footer-links">
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">Dribbble</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function handleSubmit() {
+      const name    = document.getElementById('name').value.trim();
+      const email   = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !email || !message) {
+        alert('Please fill in at least your name, email, and message.');
+        return;
+      }
+
+      document.getElementById('success-msg').style.display = 'block';
+      document.getElementById('name').value    = '';
+      document.getElementById('email').value   = '';
+      document.getElementById('message').value = '';
+    }
+  </script>
+
+</body>
+</html>

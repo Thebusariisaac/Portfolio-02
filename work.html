@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work — Alex Voss</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+
+  <nav>
+    <a class="nav-logo" href="index.html">AV<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html" class="active">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="page">
+    <div class="container">
+
+```
+  <!-- PAGE HEADER -->
+  <div style="padding: 3rem 0 calc(var(--gap)*1.5);">
+    <span class="label" style="display:block; margin-bottom:1rem;">02 / SELECTED WORK</span>
+    <h1 class="display fade-in" style="line-height:0.88;">WORK</h1>
+    <p style="color:var(--muted); max-width:520px; margin-top:1.5rem;" class="fade-in">
+      A curated selection of product design, brand identity, and front-end development projects from 2021–2026.
+    </p>
+  </div>
+
+  <!-- FILTER BAR -->
+  <div style="display:flex; gap:0.75rem; flex-wrap:wrap; margin-bottom:calc(var(--gap)*1.5); padding-top:1rem; border-top:1px solid var(--border);">
+    <button class="btn btn-primary" style="padding:0.5rem 1.2rem;">All</button>
+    <button class="btn btn-outline" style="padding:0.5rem 1.2rem;">Product</button>
+    <button class="btn btn-outline" style="padding:0.5rem 1.2rem;">Branding</button>
+    <button class="btn btn-outline" style="padding:0.5rem 1.2rem;">Web</button>
+    <button class="btn btn-outline" style="padding:0.5rem 1.2rem;">Motion</button>
+  </div>
+
+  <!-- PROJECTS GRID -->
+  <div class="grid-3" style="margin-bottom:calc(var(--gap)*2);">
+
+    <!-- Project 1 — large -->
+    <div class="card fade-in" style="grid-column:1/3;">
+      <div style="aspect-ratio:21/9; background:linear-gradient(135deg,#0d1a00 0%,#2a3a00 60%,#1a2a00 100%); display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden;">
+        <span style="font-family:var(--ff-head); font-size:7rem; color:var(--accent); opacity:0.12; position:absolute; letter-spacing:0.05em;">FLUX</span>
+        <div style="text-align:center; z-index:1;">
+          <div style="font-family:var(--ff-head); font-size:3rem; color:var(--accent); letter-spacing:0.1em;">FLUX</div>
+          <div class="label" style="color:rgba(232,255,0,0.5);">Dashboard · SaaS Product</div>
+        </div>
+      </div>
+      <div class="card-body" style="display:flex; align-items:flex-start; justify-content:space-between; flex-wrap:wrap; gap:1rem;">
+        <div>
+          <div class="card-tag">Product Design · UX · Figma</div>
+          <div class="card-title">Flux Dashboard Redesign</div>
+          <div class="card-desc" style="max-width:460px;">End-to-end product redesign for a B2B analytics platform. Reduced onboarding time by 58% and increased NPS from 32 to 61 through ruthless simplification of the information architecture.</div>
+        </div>
+        <a class="btn btn-outline btn-arrow" href="#" style="flex-shrink:0; margin-top:0.5rem;">View Case</a>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="card fade-in">
+      <div style="aspect-ratio:4/3; background:linear-gradient(135deg,#1a0a0a 0%,#3a1010 100%); display:flex; align-items:center; justify-content:center;">
+        <span style="font-family:var(--ff-head); font-size:3.5rem; color:var(--accent2); letter-spacing:0.1em;">NOVA</span>
+      </div>
+      <div class="card-body">
+        <div class="card-tag">Branding · Identity</div>
+        <div class="card-title">Nova Agency</div>
+        <div class="card-desc">Logo, typography system, and brand guidelines for a Berlin-based creative consultancy.</div>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="card fade-in">
+      <div style="aspect-ratio:4/3; background:linear-gradient(135deg,#00101a 0%,#001a2a 100%); display:flex; align-items:center; justify-content:center;">
+        <span style="font-family:var(--ff-head); font-size:3.5rem; color:#4de8ff; letter-spacing:0.1em;">PULSE</span>
+      </div>
+      <div class="card-body">
+        <div class="card-tag">Web Design · React</div>
+        <div class="card-title">Pulse Health App</div>
+        <div class="card-desc">Consumer health tracking app with real-time data visualisation and personalised coaching flows.</div>
+      </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="card fade-in">
+      <div style="aspect-ratio:4/3; background:linear-gradient(135deg,#0a001a 0%,#1a003a 100%); display:flex; align-items:center; justify-content:center;">
+        <span style="font-family:var(--ff-head); font-size:3.5rem; color:#b04dff; letter-spacing:0.1em;">ORB</span>
+      </div>
+      <div class="card-body">
+        <div class="card-tag">Motion · 3D</div>
+        <div class="card-title">Orb Motion Intro</div>
+        <div class="card-desc">Animated brand introduction sequence using Three.js and GSAP for a generative AI startup.</div>
+      </div>
+    </div>
+
+    <!-- Project 5 -->
+    <div class="card fade-in">
+      <div style="aspect-ratio:4/3; background:linear-gradient(135deg,#1a0f00 0%,#2a1a00 100%); display:flex; align-items:center; justify-content:center;">
+        <span style="font-family:var(--ff-head); font-size:3.5rem; color:#ffb04d; letter-spacing:0.1em;">KITE</span>
+      </div>
+      <div class="card-body">
+        <div class="card-tag">E-commerce · Shopify</div>
+        <div class="card-title">Kite Outdoor Store</div>
+        <div class="card-desc">Custom Shopify storefront for an outdoor gear brand. 42% increase in mobile conversion post-launch.</div>
+      </div>
+    </div>
+
+    <!-- Project 6 -->
+    <div class="card fade-in">
+      <div style="aspect-ratio:4/3; background:linear-gradient(135deg,#001a10 0%,#002a1a 100%); display:flex; align-items:center; justify-content:center;">
+        <span style="font-family:var(--ff-head); font-size:3.5rem; color:#4dffb0; letter-spacing:0.1em;">FERN</span>
+      </div>
+      <div class="card-body">
+        <div class="card-tag">Branding · Web</div>
+        <div class="card-title">Fern Finance</div>
+        <div class="card-desc">Sustainable finance startup. Full brand system, marketing site, and onboarding product design.</div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+```
+
+  </div>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-copy">© 2026 Alex Voss. All rights reserved.</span>
+        <ul class="footer-links">
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">Dribbble</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
